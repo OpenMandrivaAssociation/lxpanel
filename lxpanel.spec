@@ -23,10 +23,10 @@
 Summary:	Lightweight X11 desktop panel based on fbpanel
 Name:		lxpanel
 Version:	0.11.1
-Release:	2
+Release:	3
 License:	GPLv2+
 Group:		Graphical desktop/Other
-Url:		https://www.lxde.org
+Url:		https://github.com/lxde/lxpanel
 # Use active maintained fork
 #Source0:	https://github.com/lxde-continued/%{name}/releases/download/%{name}-%{version}/%{name}-%{version}.tar.bz2
 #Source0:	http://downloads.sourceforge.net/lxde/lxpanel-%{version}.tar.xz
